@@ -68,7 +68,6 @@ namespace scheduler
 		std::vector<timer::Timer> advance(Time to)
 		{
 			std::vector <timer::Timer> fired;
-			now_ = to;
 			
 			while (!heap_.empty() && heap_.peek().state.at <= to)
 			{
@@ -88,7 +87,6 @@ namespace scheduler
 	private:
 		MyHeap::Heap<timer::Timer, std::less<timer::Timer>> heap_;
 		std::unordered_map<Id, timer::State> active_;
-		Time now_ = 0;
 		int orderTask_ = 0;
 	};
 }
