@@ -70,7 +70,7 @@ namespace scheduler
 			std::vector <timer::Timer> fired;
 			now_ = to;
 			
-			while (!heap_.empty() && heap_.peek().state.at <= now_)
+			while (!heap_.empty() && heap_.peek().state.at <= to)
 			{
 				timer::Timer timer = heap_.pop();
 				auto it = active_.find(timer.id);
