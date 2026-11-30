@@ -28,7 +28,7 @@ project/
 Из корня проекта:
 
 ```bash
-g++ -std=c++17 -O2 -Wall -Wextra -Iinclude src/main.cpp tests/Test.cpp tests/Bench.cpp -o bloom_app
+g++ -std=c++17 -O2 -Wall -Wextra -Iinclude src/main.cpp tests/Test.cpp tests/Bench.cpp -o task4_var6.exe
 ```
 
 Для MSVC можно создать Console Application, добавить три `.cpp` файла в проект
@@ -39,13 +39,13 @@ g++ -std=c++17 -O2 -Wall -Wextra -Iinclude src/main.cpp tests/Test.cpp tests/Ben
 Обычный режим использует `data/blocked.csv` и `data/checks.csv`:
 
 ```bash
-./bloom_app
+./task4_var6.exe
 ```
 
 Можно передать пути и параметры фильтра:
 
 ```bash
-./bloom_app data/blocked.csv data/checks.csv 8192 5
+./task4_var6.exe data/blocked.csv data/checks.csv 8192 5
 ```
 
 Аргументы: `blocked.csv`, `checks.csv`, `m` (число битов, `m > 0`),
@@ -57,10 +57,10 @@ g++ -std=c++17 -O2 -Wall -Wextra -Iinclude src/main.cpp tests/Test.cpp tests/Ben
 ## Тесты и замеры
 
 ```bash
-./bloom_app --test
-./bloom_app --bench
-./bloom_app --bench 32768
-./bloom_app --bench 32768 csv
+./task4_var6.exe --test
+./task4_var6.exe --bench
+./task4_var6.exe --bench 32768
+./task4_var6.exe --bench 32768 csv
 ```
 
 Тесты проверяют пустой фильтр и пустой набор блокировок, некорректные `m` и `d`,
