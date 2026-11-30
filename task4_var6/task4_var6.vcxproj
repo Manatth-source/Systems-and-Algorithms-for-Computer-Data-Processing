@@ -20,8 +20,12 @@
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="src\main.cpp" />
+    <ClCompile Include="tests\Bench.cpp" />
+    <ClCompile Include="tests\Test.cpp" />
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="include\BloomFilter.hpp" />
+    <ClInclude Include="include\Hashing.hpp" />
     <ClInclude Include="include\HashTable.hpp" />
   </ItemGroup>
   <PropertyGroup Label="Globals">
