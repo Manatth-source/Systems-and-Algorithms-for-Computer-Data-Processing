@@ -49,4 +49,4 @@ public:
     }
 };
 
-}//namespace core
+} // namespace core
