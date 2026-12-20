@@ -85,7 +85,7 @@ private:
 
 
 
-template <class G>
+template <Graph G>
 class Bfs final : public GraphTraversal<G>
 {
 protected:
@@ -96,7 +96,7 @@ protected:
 };
 
 
-template <class G>
+template <Graph G>
 class Dfs final : public GraphTraversal<G>
 {
 protected:
