@@ -8,7 +8,8 @@ namespace core
 {
 
 template <class T>
-class ICandidates {
+class ICandidates
+{
 public:
     virtual ~ICandidates() = default;
     virtual void push(T item) = 0;
@@ -18,7 +19,8 @@ public:
 
 // An abstract class for traversals via a queue or stack.
 template <class T>
-class DequeCandidates : public ICandidates<T> {
+class DequeCandidates : public ICandidates<T>
+{
 public:
     void push(T item) override final { items_.push_back(std::move(item)); }
     bool empty() const override final { return items_.empty(); }
@@ -29,7 +31,8 @@ protected:
 
 
 template <class T>
-class FifoFrontier final : public DequeCandidates<T> {
+class FifoFrontier final : public DequeCandidates<T>
+{
 public:
     T pop() override {
         T item = std::move(this->items_.front());
@@ -40,7 +43,8 @@ public:
 
 
 template <class T>
-class LifoFrontier final : public DequeCandidates<T> {
+class LifoFrontier final : public DequeCandidates<T>
+{
 public:
     T pop() override {
         T item = std::move(this->items_.back());
