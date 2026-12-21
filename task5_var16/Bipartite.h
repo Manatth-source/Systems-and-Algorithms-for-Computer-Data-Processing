@@ -43,7 +43,7 @@ public:
         if (parent)
         {
             const std::size_t p = g_.indexOf(*parent);
-            color_[i] = 1 - color_[p];
+            color_[i] = static_cast<int8_t>(1 - color_[p]);
             depth_[i] = depth_[p] + 1;
             parent_[i] = parent;
         }
@@ -104,7 +104,7 @@ private:
     Vertex parent(const Vertex& v) const { return *parent_[g_.indexOf(v)]; }
 
     const G& g_;
-    std::vector<int> color_;
+    std::vector<int8_t> color_;
     std::vector<int> depth_;
     std::vector<std::optional<Vertex>> parent_;
     std::optional<std::pair<Vertex, Vertex>> conflict_;
